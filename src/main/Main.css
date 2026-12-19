@@ -13,11 +13,11 @@
 .main-form-container {
   width: 100%;
   max-width: 500px;
-   background:  #f6a6ae; 
+   background:  #fde3e6; 
   padding: 40px;
   border-radius: 20px;
-  border:2px solid  #ff4154b8;
-  box-shadow: 0 10px 30px  #ff4154;
+  border:2px solid  #ffaeb6b8;
+  box-shadow: 0 10px 30px  #ff6a79;
 }
  
 /* Заголовок-описание */

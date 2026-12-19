@@ -8,6 +8,9 @@ const Header = ({setCurrentPage}) => {
 	// Состояние для активного пункта меню
 	const [activeItem, setActiveItem] = useState('Главная');
 
+	//состояние для меню звонильников
+	const[isMenuOpen, setIsMenuOpen]=useState(false);
+
 	// Обработчик клика по пункту меню
   const  handleNavClick=(item)=>{
 		setActiveItem(item);
@@ -24,6 +27,10 @@ const Header = ({setCurrentPage}) => {
 		setCurrentPage('main')
 		//возвращаем на главную
 	}
+}
+
+const toggleMenu=()=>{
+	setIsMenuOpen(!isMenuOpen)
 };
 	return (
 		<header className='header'>
@@ -33,12 +40,20 @@ const Header = ({setCurrentPage}) => {
 				<div className='header-logo-subtitle'>Новые маста, новые друзья</div>
 			</div>
 
+			{/* навигация для звонильниковю кнопка бургер */}
+			<button className={`header-burger ${isMenuOpen ? 'header-burger-open' : ''}`}
+			onClick={toggleMenu}
+			aria-label="Открыть меню">
+				<span></span>
+				<span></span>
+				<span></span>
+			</button>
 			{/*  Навигация (меню) */}
-			<ul className='header-nav'>
+			<ul className={`header-nav ${isMenuOpen ? 'header-nav-open' : " "}`}>
 				{navItems.map((item) => (
 					<li
 						key={item}
-						className={`header-nav-item ${activeItem === item ? 'header-nav-item--active' : ''}`}
+						className={`header-nav-item ${activeItem === item ? 'header-nav-item-active' : ''}`}
 						onClick={() => handleNavClick(item)}
 					>
 						{item}

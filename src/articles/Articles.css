@@ -55,7 +55,7 @@
 }
  
 .article-card {
-  background: rgba(255, 255, 255, 0.95);
+  background:#fde3e6;
   padding: 25px;
   border-radius: 12px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
@@ -75,7 +75,7 @@
 }
  
 .article-card-country {
-  background-color: #ffc1c7;
+  background-color: #fde3e6;
   color: #ff4154;
   padding: 4px 10px;
   border-radius: 20px;
@@ -111,7 +111,7 @@
  
 /* Форма добавления статьи */
 .articles-form {
-  background:#ffc1c7;
+  background:#fde3e6;
   padding: 30px;
   border-radius: 12px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
@@ -131,7 +131,7 @@
   display: block;
   font-size: 14px;
   font-weight: 600;
-  color: #334155;
+  color: #ff4154;
   margin-bottom: 6px;
 }
  
