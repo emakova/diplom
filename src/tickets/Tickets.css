@@ -79,7 +79,7 @@
   transform: translateY(-2px);
 }
  
-/*  Результаты поиска (Билеты) */
+/* Билеты */
 .flight-results {
   margin-bottom: 50px;
 }
@@ -131,7 +131,7 @@
   text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
 }
  
-/* === Карусель стран === */
+/* карусель стран */
 .carousel {
   margin-top: 40px;
   overflow: hidden;

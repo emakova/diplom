@@ -1,4 +1,4 @@
-/* === Основной контейнер === */
+/* Основной контейнер */
 .main {
   display: flex;
   justify-content: center;
@@ -9,7 +9,7 @@
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
  
-/* === Форма регистрации === */
+/* Форма регистрации */
 .main-form-container {
   width: 100%;
   max-width: 500px;
@@ -123,7 +123,7 @@
   transform: translateY(0);
 }
  
-/* === Модальное окно === */
+/* Модальное окно */
 .modal-overlay {
   position: fixed;
   top: 0;
@@ -168,7 +168,7 @@
   display: block;
   width: 100%;
   padding: 15px;
-  background-color: #22c55e; /* Зеленый */
+  background-color: #22c55e; 
   color: white;
   border: none;
   border-radius: 30px;

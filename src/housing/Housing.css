@@ -1,4 +1,4 @@
-/* СТРАНИЦА СПИСКА ЖИЛЬЯ  */
+
 .housing-page {
   max-width: 1000px;
   margin: 0 auto;
@@ -147,7 +147,7 @@
   text-transform: uppercase;
 }
  
-/* === ДЕТАЛЬНАЯ СТРАНИЦА === */
+/*  детальная страница */
 .housing-details {
   max-width: 900px;
   margin: 0 auto;
@@ -315,7 +315,7 @@
   background-color: #eab308;
 }
  
-/* Адаптив для формы */
+/* адаптация для формы */
 @media (max-width: 768px) {
   .add-housing-form__grid {
     grid-template-columns: 1fr;

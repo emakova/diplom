@@ -100,7 +100,7 @@
   transition: all 0.3s ease;
 }
  
-/* Анимация в крестик при открытии (опционально) */
+/* Анимация в крестик при открытии */
 .header-burger-open span:nth-child(1) {
   transform: translateY(9.5px) rotate(45deg);
 }
